@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<canvas id="particles"></canvas>
+  <div class="cursor"></div>
+<div class="loader">
+  <div class="loader-text">Loading...</div>
+</div>
+  <nav>
+    <h1 class="logo">P<span>rotfo</span></h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="section home">
+    <h2>Hello, I'm</h2>
+    <h1 class="main-name">Jagruthi Polu</h1>
+    <h3><span class="typing"></span></h3>
+    <button class="btn">Explore</button>
+  </section>
+
+  <section id="about" class="section about hidden">
+    <h2>About Me</h2>
+    <p>
+      I build creative digital experiences with powerful animations and unique design systems.
+    </p>
+  </section>
+
+  <section id="projects" class="section projects hidden">
+    <h2>My Projects</h2>
+    <div class="project-container">
+      <div class="card">Project One</div>
+      <div class="card">Project Two</div>
+      <div class="card">Project Three</div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact hidden">
+    <h2>Contact Me</h2>
+    <button class="btn">Let's Talk</button>
+  </section>
+<section class="section skills hidden">
+  <h2>My Skills</h2>
+
+  <div class="skill">
+    <p>HTML</p>
+    <div class="progress"><div class="progress-bar" data-width="95%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>CSS</p>
+    <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+  </div>
+
+  <div class="skill">
+    <p>JavaScript</p>
+    <div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+  </div>
+</section>
+  <script src="script.js"></script>
+</body>
+</html>
